@@ -1,0 +1,370 @@
+{
+  "version": 2,
+  "featured": "poof",
+  "apps": [
+    {
+      "id": "poof",
+      "name": "Poof",
+      "bundleID": "dev.khalidkhalil.poof",
+      "repo": "kakhaliel/Poof-Releases",
+      "accent": "#22D3EE",
+      "category": "Utilities",
+      "lab": "poof",
+      "tagline": "Clutter, gone in a poof.",
+      "summary": "Poof is a small, careful Mac cleaner. It finds junk, leftover app files, big and duplicate files, similar photos, browser traces and login items, shows you everything before it acts, and puts what you remove in the Trash so you can take it back. It also updates your apps, maps your disk and keeps an eye on your Mac from the menu bar.",
+      "tags": [
+        "Cleaner",
+        "Utilities",
+        "Menu bar"
+      ],
+      "requirements": "macOS 14 or later",
+      "icon": "https://khalidkhalil.dev/img/apps/poof/icon.png",
+      "hero": "https://khalidkhalil.dev/img/apps/poof/hero.webp",
+      "card": "https://khalidkhalil.dev/img/apps/poof/card.webp",
+      "screens": [
+        {
+          "image": "https://khalidkhalil.dev/img/apps/poof/1.webp",
+          "title": "Copies, not names",
+          "text": "Duplicates compares what is inside the files, not their names. The oldest copy is always kept, even if you select them all."
+        },
+        {
+          "image": "https://khalidkhalil.dev/img/apps/poof/2.webp",
+          "title": "Photos that look the same",
+          "text": "Bursts, edits and resized copies are grouped with real thumbnails. Nothing is selected for you, and the Photos library is never touched."
+        },
+        {
+          "image": "https://khalidkhalil.dev/img/apps/poof/3.webp",
+          "title": "Every app up to date",
+          "text": "Newer versions from the App Store, each developer’s own update feed and Homebrew, updated in one place. Only a version from the same developer is installed."
+        },
+        {
+          "image": "https://khalidkhalil.dev/img/apps/poof/4.webp",
+          "title": "See where the space went",
+          "text": "Space Lens draws your disk as blocks you can click into, folder by folder, with a list of the biggest items beside it."
+        },
+        {
+          "image": "https://khalidkhalil.dev/img/apps/poof/5.webp",
+          "title": "Your Mac at a glance",
+          "text": "The menu bar shows a Mac Health rating, live disk, memory and CPU, the Trash and an internet speed test, with Quick Clean one click away."
+        }
+      ],
+      "features": [
+        {
+          "title": "Cleanup",
+          "text": "App caches, logs, Xcode build leftovers, caches from AI tools and downloaded AI models. Safe junk is selected for you; big models are not."
+        },
+        {
+          "title": "Uninstaller",
+          "text": "Remove an app together with the caches, preferences and helpers it leaves in your Library."
+        },
+        {
+          "title": "Large, old and duplicate files",
+          "text": "Find files over 50 MB you forgot about, exact copies of the same file, and photos that look almost the same."
+        },
+        {
+          "title": "Browser privacy",
+          "text": "Clear history, cookies, cache and recently closed tabs in Safari, Chrome, Edge, Brave, Arc and Vivaldi. Passwords and bookmarks stay."
+        },
+        {
+          "title": "Login items and maintenance",
+          "text": "See what opens when you log in, stop leftovers from deleted apps, and run quick fixes like rebuilding Launch Services or flushing DNS."
+        },
+        {
+          "title": "Safe by design",
+          "text": "You see everything before it happens, removed items go to the Trash, nothing outside your home folder and Applications is touched, and every removal is logged."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why does macOS say it can’t check the app?",
+          "a": "Poof is signed without an Apple Developer ID. The first time, open System Settings → Privacy & Security and click Open Anyway."
+        },
+        {
+          "q": "Does Poof delete my files?",
+          "a": "No. Everything Poof removes goes to the Trash, so you can put it back. Only what is already in the Trash is deleted for good, and Poof asks first."
+        },
+        {
+          "q": "Why does it ask for Full Disk Access?",
+          "a": "macOS hides some folders, like Safari’s data and the Trash, from apps. With Full Disk Access Poof can see and clean them. It works without it, with fewer results."
+        },
+        {
+          "q": "Does it send any data?",
+          "a": "No. Poof only goes online to check for its own updates, to look up newer versions of your apps when you open App Updates, and for the speed test when you start it."
+        },
+        {
+          "q": "Does it work on Intel Macs?",
+          "a": "Yes. Poof is a universal app for Apple Silicon and Intel Macs running macOS 14 or later."
+        }
+      ]
+    },
+    {
+      "id": "swoop",
+      "name": "Swoop",
+      "bundleID": "dev.khalidkhalil.swoop",
+      "repo": "kakhaliel/Swoop-Releases",
+      "accent": "#10B981",
+      "category": "Productivity",
+      "lab": "swoop",
+      "tagline": "Downloads that swoop in, on every connection.",
+      "summary": "Swoop is a download manager for the Mac. It splits each file across many connections at once, picks up where it left off after a pause or a restart, and saves videos and whole playlists from YouTube and most video sites.",
+      "tags": [
+        "Downloads",
+        "Video",
+        "Menu bar",
+        "Browser extension"
+      ],
+      "requirements": "macOS 14 Sonoma or later",
+      "icon": "https://khalidkhalil.dev/img/apps/swoop/icon.png",
+      "hero": "https://khalidkhalil.dev/img/apps/swoop/hero.webp",
+      "card": "https://khalidkhalil.dev/img/apps/swoop/card.webp",
+      "screens": [
+        {
+          "image": "https://khalidkhalil.dev/img/apps/swoop/1.webp",
+          "title": "Paste a link",
+          "text": "Press ⌘N and paste one link or many, or drop a link anywhere on the window. Swoop finds the size and starts."
+        },
+        {
+          "image": "https://khalidkhalil.dev/img/apps/swoop/2.webp",
+          "title": "Or click Download in your browser",
+          "text": "The Swoop extension sends downloads from Chrome, Edge, Brave and Arc to Swoop. A small window lets you rename the file, pick the folder and, for videos, the quality."
+        },
+        {
+          "image": "https://khalidkhalil.dev/img/apps/swoop/3.webp",
+          "title": "Save whole playlists",
+          "text": "Tick the videos you want, as video or MP3. They download in order as \"01 - Title\", \"02 - Title\", in a folder named after the playlist."
+        },
+        {
+          "image": "https://khalidkhalil.dev/img/apps/swoop/4.webp",
+          "title": "Keep an eye on it from the menu bar",
+          "text": "The gull in the menu bar shows the total speed. Its menu lists every download and lets you pause, resume or limit the speed."
+        }
+      ],
+      "features": [
+        {
+          "title": "Many connections at once",
+          "text": "Each file is split into pieces that download side by side, with more connections added while it keeps getting faster (up to 32)."
+        },
+        {
+          "title": "Pause and resume, even after a restart",
+          "text": "Stop any download and continue later, also after quitting Swoop or restarting the Mac."
+        },
+        {
+          "title": "Videos and MP3",
+          "text": "YouTube, Vimeo, X, Instagram, TikTok and most video sites, in the quality you pick, converted to H.264 so every Mac plays them."
+        },
+        {
+          "title": "Catches browser downloads",
+          "text": "A free extension for Chrome, Edge, Brave and Arc sends downloads to Swoop and puts a Download button on any video."
+        },
+        {
+          "title": "Schedule and speed limit",
+          "text": "Start at 2 AM, pause at 8 AM, cap the speed for all downloads, and sleep or shut down the Mac when everything is done."
+        },
+        {
+          "title": "Updates itself",
+          "text": "Swoop checks for new versions and installs them with one click; running downloads pick up again after the restart."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why does macOS say it can’t check the app?",
+          "a": "Swoop is signed without an Apple Developer ID. The first time, open System Settings → Privacy & Security and click Open Anyway."
+        },
+        {
+          "q": "How do I add the browser extension?",
+          "a": "Open Swoop’s Settings → Browser and follow the two steps: turn on Developer mode in chrome://extensions, click Load unpacked and choose the folder Swoop shows you. It works in Chrome, Edge, Brave and Arc."
+        },
+        {
+          "q": "Does it work with Safari or Firefox?",
+          "a": "Not yet. You can still paste any link into Swoop, from any browser."
+        },
+        {
+          "q": "What happens if Swoop is closed when I download in the browser?",
+          "a": "The browser keeps the download as usual, so nothing gets lost."
+        },
+        {
+          "q": "Where do the video tools come from?",
+          "a": "The first time you save a video, Swoop asks to download yt-dlp and ffmpeg from their official pages and checks them before use. Nothing else is installed."
+        }
+      ]
+    },
+    {
+      "id": "overlook",
+      "name": "Overlook",
+      "bundleID": "dev.khalidkhalil.overlook",
+      "repo": "kakhaliel/Overlook-Releases",
+      "accent": "#F59E0B",
+      "category": "Utilities",
+      "lab": "overlook",
+      "tagline": "Your MacBook notch, alive.",
+      "summary": "Overlook turns the notch into a small island that opens when you point at it. It shows what’s playing, gives you a timer, your calendar, clipboard history and a place to park files, and reacts when you plug in the charger or connect headphones.",
+      "tags": [
+        "Notch",
+        "Menu bar",
+        "Music"
+      ],
+      "requirements": "macOS 14 Sonoma or later",
+      "icon": "https://khalidkhalil.dev/img/apps/overlook/icon.png",
+      "hero": "https://khalidkhalil.dev/img/apps/overlook/hero.webp",
+      "card": "https://khalidkhalil.dev/img/apps/overlook/card.webp",
+      "screens": [
+        {
+          "image": "https://khalidkhalil.dev/img/apps/overlook/1.webp",
+          "title": "It sits in the notch",
+          "text": "Closed, Overlook stays on the two sides of the camera. While music plays you see the artwork and live bars."
+        },
+        {
+          "image": "https://khalidkhalil.dev/img/apps/overlook/2.webp",
+          "title": "Point at it to open",
+          "text": "Move the mouse to the notch and it opens. Tabs switch between music, calendar, timer, mirror, color picker, clipboard, Shelf and system stats."
+        },
+        {
+          "image": "https://khalidkhalil.dev/img/apps/overlook/3.webp",
+          "title": "It reacts",
+          "text": "Plug in the charger, connect AirPods, turn on Caps Lock or finish a download, and the notch shows a small pixel animation and a word."
+        },
+        {
+          "image": "https://khalidkhalil.dev/img/apps/overlook/4.webp",
+          "title": "Make it yours",
+          "text": "Pick the Pixel or Classic style, any accent color, which tabs and notices you want, and add your first name so it greets you."
+        }
+      ],
+      "features": [
+        {
+          "title": "Now playing",
+          "text": "Apple Music, Spotify and browser players like YouTube, with artwork, a seek bar, playback controls and sound output."
+        },
+        {
+          "title": "Shelf",
+          "text": "Drag files at the notch to AirDrop them, keep a copy, or move them in, then drag them out again."
+        },
+        {
+          "title": "Timer and calendar",
+          "text": "Start a timer in two clicks and see the time beside the notch; check your next events at a glance."
+        },
+        {
+          "title": "Clipboard history",
+          "text": "The last 25 things you copied, kept in memory only, skipping password managers."
+        },
+        {
+          "title": "Mirror and color picker",
+          "text": "A quick camera mirror that is on only while its tab is open, and a color picker that copies HEX."
+        },
+        {
+          "title": "Live moments",
+          "text": "Charging, headphones, camera and mic in use, Caps Lock, downloads and volume show up on the closed notch."
+        },
+        {
+          "title": "Updates itself",
+          "text": "Overlook checks for new versions at launch and every few hours, and installs them with one click."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does it work on a Mac without a notch?",
+          "a": "Yes. On Macs without a notch it shows a small pill at the top of the screen."
+        },
+        {
+          "q": "Why does macOS say it can’t check the app?",
+          "a": "Overlook is signed without an Apple Developer ID. The first time, open System Settings → Privacy & Security and click Open Anyway."
+        },
+        {
+          "q": "Does it send any data?",
+          "a": "No. Everything stays on your Mac, and the clipboard history is kept in memory only."
+        },
+        {
+          "q": "Why doesn’t music from my browser show up?",
+          "a": "Turn on \"Allow JavaScript from Apple Events\" once in the browser: in Safari under Develop, in Chrome, Brave, Edge and Arc under View → Developer."
+        }
+      ]
+    },
+    {
+      "id": "thock",
+      "name": "Thock",
+      "bundleID": "app.thock.local",
+      "repo": "kakhaliel/Thock-Releases",
+      "accent": "#8B5CF6",
+      "category": "Entertainment",
+      "lab": "thock",
+      "tagline": "Mechanical keyboard sounds for your MacBook.",
+      "summary": "Thock lives in the menu bar and makes your MacBook keyboard sound like a real mechanical keyboard. The harder you hit a key, the louder it clicks.",
+      "tags": [
+        "Menu bar",
+        "Sound",
+        "Fun"
+      ],
+      "requirements": "macOS 13 Ventura or later",
+      "icon": "https://khalidkhalil.dev/img/apps/thock/icon.png",
+      "hero": "https://khalidkhalil.dev/img/apps/thock/menu.webp",
+      "screens": [
+        {
+          "image": "https://khalidkhalil.dev/img/apps/thock/sounds.webp",
+          "title": "Pick a sound pack",
+          "text": "16 real switches, from Cherry MX and Holy Panda to NK Cream, Topre and Buckling Spring. Play each one before you choose."
+        },
+        {
+          "image": "https://khalidkhalil.dev/img/apps/thock/feel.webp",
+          "title": "It feels how hard you type",
+          "text": "The MacBook’s motion sensor feels the knock of every key. Thock plays a soft, medium, hard or slam sound and learns your normal touch."
+        },
+        {
+          "image": "https://khalidkhalil.dev/img/apps/thock/appearance.webp",
+          "title": "Make it yours",
+          "text": "Pixel or Classic for the menu bar and panel, and any accent color you like."
+        }
+      ],
+      "features": [
+        {
+          "title": "16 sound packs",
+          "text": "Cherry MX, Holy Panda, NK Cream, Topre, Buckling Spring and more real mechanical keyboard sounds."
+        },
+        {
+          "title": "Feels every press",
+          "text": "Soft, medium, hard or slam, read from the MacBook’s built-in motion sensor."
+        },
+        {
+          "title": "Stereo by key position",
+          "text": "Keys on the left sound from the left speaker, keys on the right from the right."
+        },
+        {
+          "title": "Natural and crisp",
+          "text": "Pitch variety keeps long typing from sounding like a loop, and a clarity filter keeps every click clean."
+        },
+        {
+          "title": "Just for fun",
+          "text": "A boom when you slam Enter, and Shouting mode, which turns a slammed letter into a capital."
+        },
+        {
+          "title": "Your look",
+          "text": "A pixel menu bar icon and launch animation, or the Classic macOS look, in any accent color."
+        },
+        {
+          "title": "Updates itself",
+          "text": "When a new version is out, Thock shows what’s new and installs it with one click."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is Thock free?",
+          "a": "Yes. Thock is free to download and use."
+        },
+        {
+          "q": "Which Macs does it run on?",
+          "a": "Any Mac on macOS 13 Ventura or later. One universal app for Apple Silicon and Intel."
+        },
+        {
+          "q": "Why does macOS block it the first time?",
+          "a": "Thock is not notarised by Apple yet. Open System Settings, then Privacy & Security, and click Open Anyway. You only do this once."
+        },
+        {
+          "q": "Will it play through my headphones?",
+          "a": "Only if you want it to. Turn on \"Built-in speakers only\" and Thock goes quiet when headphones are connected."
+        },
+        {
+          "q": "Does Shouting mode change what I type?",
+          "a": "Yes. It deletes the slammed letter and types it again as a capital, so leave it off in games and terminals."
+        }
+      ]
+    }
+  ]
+}
