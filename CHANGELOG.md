@@ -1,5 +1,12 @@
 # What's new in Double K
 
+## v0.1.1 — 2026-12-03
+
+- Improved: the top of every app page is tidier. The icon sits beside the name and buttons, and price, version, size, requirements and category are in one row.
+- Improved: the main button is easier to spot, and a waiting update shows the old and new version.
+- Improved: calmer app pages, without the glow under icons and behind pictures.
+- Fixed: Double K said "Checked now" or "up to date" when it couldn't reach GitHub. It now says it couldn't check.
+
 ## v0.1.0 — 2026-12-02
 
 First release.
