@@ -1,5 +1,10 @@
 # What's new in Double K
 
+## v0.1.2 — 2026-12-03
+
+- Improved: app pages and their pictures now come from Double K itself, not from the website.
+- Removed: the website link in an app's "…" menu.
+
 ## v0.1.1 — 2026-12-03
 
 - Improved: the top of every app page is tidier. The icon sits beside the name and buttons, and price, version, size, requirements and category are in one row.
