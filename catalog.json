@@ -20,7 +20,6 @@
       "requirements": "macOS 14 or later",
       "icon": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/poof/icon.png",
       "hero": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/poof/hero.webp",
-      "card": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/poof/card.webp",
       "screens": [
         {
           "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/poof/1.webp",
@@ -116,7 +115,6 @@
       "requirements": "macOS 14 Sonoma or later",
       "icon": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/swoop/icon.png",
       "hero": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/swoop/hero.webp",
-      "card": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/swoop/card.webp",
       "screens": [
         {
           "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/swoop/1.webp",
@@ -206,7 +204,6 @@
       "requirements": "macOS 14 Sonoma or later",
       "icon": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/overlook/icon.png",
       "hero": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/overlook/hero.webp",
-      "card": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/overlook/card.webp",
       "screens": [
         {
           "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/overlook/1.webp",
@@ -363,6 +360,91 @@
         {
           "q": "Does Shouting mode change what I type?",
           "a": "Yes. It deletes the slammed letter and types it again as a capital, so leave it off in games and terminals."
+        }
+      ]
+    },
+    {
+      "id": "popcorn",
+      "name": "Popcorn",
+      "bundleID": "dev.khalidkhalil.popcorn",
+      "repo": "kakhaliel/Popcorn-Releases",
+      "accent": "#F43F5E",
+      "category": "Entertainment",
+      "lab": "popcorn",
+      "tagline": "Your movies and shows, on every screen.",
+      "summary": "Popcorn is a home media server for the Mac. Point it at your Movies and TV folders and it builds a library with posters, descriptions and ratings, plays every format, and remembers where you stopped.",
+      "tags": [
+        "Movies",
+        "TV shows",
+        "Media server",
+        "Menu bar"
+      ],
+      "requirements": "macOS 26 Tahoe or later",
+      "icon": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/icon.png",
+      "hero": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/hero.webp",
+      "screens": [
+        {
+          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/1.webp",
+          "title": "Your folders become a library",
+          "text": "Popcorn finds every film and episode in your folders, matches it on TMDB and shows it with its poster, year and rating. New files show up by themselves."
+        },
+        {
+          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/2.webp",
+          "title": "Add your folders",
+          "text": "In Settings, turn on the server, add your Movies and TV folders and paste a free TMDB key for posters and descriptions."
+        },
+        {
+          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/3.webp",
+          "title": "Drag to install",
+          "text": "Open the DMG and drag Popcorn into Applications. The first time, open it from System Settings → Privacy & Security → Open Anyway."
+        }
+      ],
+      "features": [
+        {
+          "title": "Plays every format",
+          "text": "MP4 and MOV play as they are. MKV, AVI, HEVC, AC3 and the rest are converted while you watch with the Mac's hardware encoder. FFmpeg is built in."
+        },
+        {
+          "title": "Reads messy file names",
+          "text": "Names like Charade.1963.1080p.BluRay.mkv or Show - 1x02.mkv become the right movie or episode. Samples and extras are left out."
+        },
+        {
+          "title": "Continue Watching and Up Next",
+          "text": "Popcorn remembers where you stopped. When an episode ends, the next one starts by itself, with a small card to cancel it."
+        },
+        {
+          "title": "Arabic and international films",
+          "text": "Arabic films and shows get their Arabic titles and descriptions, their own row on the home screen and an All / Arabic / International filter."
+        },
+        {
+          "title": "Fix it by hand",
+          "text": "Wrong match? Edit → Fix Match finds the right title. Change Poster and Change Background let you pick another picture, or one of your own."
+        },
+        {
+          "title": "Lives in the menu bar",
+          "text": "Close the window and Popcorn keeps serving from the menu bar. It checks for new versions and installs them with one click."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why does macOS say it can't check the app?",
+          "a": "Popcorn is signed without an Apple Developer ID. The first time, open System Settings → Privacy & Security and click Open Anyway."
+        },
+        {
+          "q": "Where do the posters come from?",
+          "a": "From TMDB, the free movie database. Make a free account at themoviedb.org, copy your API key from Settings → API and paste it in Popcorn's Settings."
+        },
+        {
+          "q": "Do my files leave my Mac?",
+          "a": "No. Popcorn reads your folders where they are and never uploads them. It only asks TMDB about titles and GitHub about new versions."
+        },
+        {
+          "q": "Why does macOS ask about my Downloads folder again after an update?",
+          "a": "macOS asks once per signature, and an app without an Apple Developer ID gets a new one with every version. Click Allow and it remembers."
+        },
+        {
+          "q": "Is there an app for iPhone, iPad or Apple TV?",
+          "a": "They are on the way. For now Popcorn is for the Mac."
         }
       ]
     }
