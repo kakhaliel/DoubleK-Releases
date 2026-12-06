@@ -1,5 +1,9 @@
 # What's new in Double K
 
+## v0.1.3 — 2026-12-06
+
+- New: Popcorn, a home media server for your Mac, with a live demo: press Scan and watch messy file names become a library of movies and shows, or type a file name of your own.
+
 ## v0.1.2 — 2026-12-03
 
 - Improved: app pages and their pictures now come from Double K itself, not from the website.
