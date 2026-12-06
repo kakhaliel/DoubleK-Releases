@@ -381,22 +381,22 @@
       ],
       "requirements": "macOS 26 Tahoe or later",
       "icon": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/icon.png",
-      "hero": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/hero-2.webp",
+      "hero": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/hero-3.webp",
       "screens": [
         {
-          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/1.webp",
+          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/library.webp",
           "title": "Your folders become a library",
           "text": "Popcorn finds every film and episode in your folders, matches it on TMDB and shows it with its poster, year and rating. New files show up by themselves."
         },
         {
-          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/4.webp",
+          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/credits.webp",
           "title": "Who made it, and what people think",
           "text": "Every film and show page lists the director and writers, the top cast with their photos, the TMDB rating and reviews. Click a review to read it in full."
         },
         {
-          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/2.webp",
+          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/settings.webp",
           "title": "Add your folders",
-          "text": "In Settings, turn on the server, add your Movies and TV folders and paste a free TMDB key for posters and descriptions."
+          "text": "Open Popcorn → Settings… (⌘,). In Library, add your Movies and TV folders. In Server, paste a free TMDB key for posters and descriptions."
         },
         {
           "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/3.webp",
