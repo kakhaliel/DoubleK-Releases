@@ -372,7 +372,7 @@
       "category": "Entertainment",
       "lab": "popcorn",
       "tagline": "Your movies and shows, on every screen.",
-      "summary": "Popcorn is a home media server for the Mac. Point it at your Movies and TV folders and it builds a library with posters, descriptions and ratings, plays every format, and remembers where you stopped.",
+      "summary": "Popcorn is a home media server for the Mac. Point it at your Movies and TV folders and it builds a library with posters, descriptions, cast and ratings, plays every format, and remembers where you stopped.",
       "tags": [
         "Movies",
         "TV shows",
@@ -381,12 +381,17 @@
       ],
       "requirements": "macOS 26 Tahoe or later",
       "icon": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/icon.png",
-      "hero": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/hero.webp",
+      "hero": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/hero-2.webp",
       "screens": [
         {
           "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/1.webp",
           "title": "Your folders become a library",
           "text": "Popcorn finds every film and episode in your folders, matches it on TMDB and shows it with its poster, year and rating. New files show up by themselves."
+        },
+        {
+          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/4.webp",
+          "title": "Who made it, and what people think",
+          "text": "Every film and show page lists the director and writers, the top cast with their photos, the TMDB rating and reviews. Click a review to read it in full."
         },
         {
           "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/2.webp",
@@ -405,8 +410,8 @@
           "text": "MP4 and MOV play as they are. MKV, AVI, HEVC, AC3 and the rest are converted while you watch with the Mac's hardware encoder. FFmpeg is built in."
         },
         {
-          "title": "Reads messy file names",
-          "text": "Names like Charade.1963.1080p.BluRay.mkv or Show - 1x02.mkv become the right movie or episode. Samples and extras are left out."
+          "title": "Cast, crew and reviews",
+          "text": "See who directed and wrote it, the top cast with their photos, and the TMDB rating with what people wrote about it."
         },
         {
           "title": "Continue Watching and Up Next",
