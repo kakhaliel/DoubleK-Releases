@@ -389,6 +389,11 @@
           "text": "Popcorn finds every film and episode in your folders, matches it on TMDB and shows it with its poster, year and rating. New files show up by themselves."
         },
         {
+          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/collections.webp",
+          "title": "Collections",
+          "text": "Put a film's parts, a director or a movie night together. Right-click a movie, choose Add to Collection, and give it a name. The movies inside are sorted by year."
+        },
+        {
           "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/credits.webp",
           "title": "Who made it, and what people think",
           "text": "Every film and show page lists the director and writers, the top cast with their photos, the TMDB rating and reviews. Click a review to read it in full."
@@ -416,6 +421,10 @@
         {
           "title": "Continue Watching and Up Next",
           "text": "Popcorn remembers where you stopped. When an episode ends, the next one starts by itself, with a small card to cancel it."
+        },
+        {
+          "title": "Favorites, watched and collections",
+          "text": "Right-click any poster to add it to Favorites, mark it watched or unwatched, or put it in a collection. Favorites get their own row on the home screen."
         },
         {
           "title": "Arabic and international films",
