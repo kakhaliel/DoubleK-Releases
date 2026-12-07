@@ -384,7 +384,7 @@
       "hero": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/hero-3.webp",
       "screens": [
         {
-          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/library.webp",
+          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/library-2.webp",
           "title": "Your folders become a library",
           "text": "Popcorn finds every film and episode in your folders, matches it on TMDB and shows it with its poster, year and rating. New files show up by themselves."
         },
@@ -399,7 +399,7 @@
           "text": "Every film and show page lists the director and writers, the top cast with their photos, the TMDB rating and reviews. Click a review to read it in full."
         },
         {
-          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/settings.webp",
+          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/popcorn/settings-2.webp",
           "title": "Add your folders",
           "text": "Open Popcorn → Settings… (⌘,). In Library, add your Movies and TV folders. In Server, paste a free TMDB key for posters and descriptions."
         },
