@@ -427,6 +427,14 @@
           "text": "Right-click any poster to add it to Favorites, mark it watched or unwatched, or put it in a collection. Favorites get their own row on the home screen."
         },
         {
+          "title": "Filters, people and related films",
+          "text": "Filter your films and shows by genre, director or actor. Click an actor or a director to see everything they're in, and find a film's other parts and films with the same people under Related Movies."
+        },
+        {
+          "title": "Seasons with their own posters",
+          "text": "A show with several seasons shows each one with its own poster. Click a season to see its episodes, and mark a single episode watched or unwatched."
+        },
+        {
           "title": "Arabic and international films",
           "text": "Arabic films and shows get their Arabic titles and descriptions, their own row on the home screen and an All / Arabic / International filter."
         },
