@@ -42,11 +42,13 @@ Every app has a live demo on its page:
 - **Overlook**: play with the notch, using the app's own animations.
 - **Thock**: type on your keyboard and hear 16 real sound packs.
 - **Popcorn**: scan two folders of messy file names and watch them become a library of movies and shows.
+- **Clink**: pick a platform, a generation, how many and the tries, and see what it really costs in your money.
 
 <p align="center"><img src="docs/demo-overlook.png" alt="Overlook's demo"></p>
 <p align="center"><img src="docs/demo-swoop.png" alt="Swoop's demo"></p>
 <p align="center"><img src="docs/demo-thock.png" alt="Thock's demo"></p>
 <p align="center"><img src="docs/demo-popcorn.png" alt="Popcorn's demo"></p>
+<p align="center"><img src="docs/demo-clink.png" alt="Clink's demo"></p>
 
 ### Install, update, uninstall
 One click installs or opens an app. **Update All** brings every app to its newest version and reopens the ones that were open. Uninstalling first shows you exactly which files will go, and they go to the Trash, so you can put them back.

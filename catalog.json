@@ -469,6 +469,96 @@
           "a": "They are on the way. For now Popcorn is for the Mac."
         }
       ]
+    },
+    {
+      "id": "clink",
+      "name": "Clink",
+      "bundleID": "dev.khalidkhalil.clink",
+      "repo": "kakhaliel/Clink-Releases",
+      "accent": "#84CC16",
+      "category": "Finance",
+      "lab": "clink",
+      "tagline": "What your AI credits really cost.",
+      "summary": "Clink turns an AI tool's plan into the price of one credit, one image and one video, in the plan's currency and in your own. Type what your bank really charged you, list what you make, and plan a job before you spend a single credit.",
+      "tags": [
+        "AI credits",
+        "Calculator",
+        "Invoices",
+        "Menu bar"
+      ],
+      "requirements": "macOS 14 Sonoma or later",
+      "icon": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/clink/icon.png",
+      "hero": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/clink/hero.webp",
+      "screens": [
+        {
+          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/clink/1.webp",
+          "title": "The real price of one credit",
+          "text": "Add a platform with its plan: price, currency, credits, monthly or yearly. Type the amount from your bank statement, or let Clink use today's rate plus your bank's fee. One credit, one month and one unit of the plan's currency show in your own money."
+        },
+        {
+          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/clink/2.webp",
+          "title": "An invoice from a calculation",
+          "text": "Press Invoice… on the calculator. Pick the number, the client, what to show and your payment methods, and export a clean A4 PDF in paper or dark style, with your own logo."
+        },
+        {
+          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/clink/3.webp",
+          "title": "One click away in the menu bar",
+          "text": "Click the two coins in the menu bar to price a generation or a number of credits without opening the window. Add it to the Calculator from there."
+        },
+        {
+          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/clink/4.webp",
+          "title": "Drag to install",
+          "text": "Open the DMG and drag Clink into Applications. The first time, open it from System Settings → Privacy & Security → Open Anyway."
+        }
+      ],
+      "features": [
+        {
+          "title": "What your bank really charges",
+          "text": "Type the amount from your statement, taxes and card fees included, or let Clink estimate it from the live market rate plus a fee. Clink shows how much your bank adds on top."
+        },
+        {
+          "title": "Every generation, priced",
+          "text": "List what you make on each platform: images, videos, upscales, audio or your own types, with the credits each takes and how many tries you need for a keeper."
+        },
+        {
+          "title": "Videos by the clip or the second",
+          "text": "Video generations take a length, SDR or HDR, and credits per clip or per second, so a 10 second clip costs what it really costs."
+        },
+        {
+          "title": "Plan a job first",
+          "text": "The calculator adds up generations from any platform, shows the total in your currency and in each plan's currency, and how much of the month's credits it uses."
+        },
+        {
+          "title": "Invoices with your logo",
+          "text": "Turn a calculation into an A4 PDF: number, client, project, your logo (SVG or PNG), credits and tries if you want them, and your payment methods."
+        },
+        {
+          "title": "Your look",
+          "text": "Pixel style by default, or Classic macOS icons and fonts. Pick your own accent color. Your data stays in one file on your Mac."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why does macOS say it can't check the app?",
+          "a": "Clink is signed without an Apple Developer ID. The first time, open System Settings → Privacy & Security and click Open Anyway."
+        },
+        {
+          "q": "Which AI tools does it work with?",
+          "a": "Any tool that sells credits. You type the plan's price, currency and credits from its pricing page, and the credits each generation takes."
+        },
+        {
+          "q": "What are tries?",
+          "a": "How many generations you usually make to keep one result. With 4 tries, one kept image costs four times its credits, and Clink counts that."
+        },
+        {
+          "q": "Where do the exchange rates come from?",
+          "a": "From free public currency rates, a few times a day. If you type what your bank charged you, Clink uses that instead."
+        },
+        {
+          "q": "Does my data leave my Mac?",
+          "a": "No. Your platforms, prices and invoices stay on your Mac. Clink only downloads the day's currency rates and checks GitHub for new versions."
+        }
+      ]
     }
   ]
 }

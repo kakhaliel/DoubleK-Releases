@@ -1,5 +1,9 @@
 # What's new in Double K
 
+## v0.1.5 — 2026-12-08
+
+- New: Clink, the real cost of your AI credits, with a live demo: pick a platform, a generation, how many and the tries, and see what it really costs.
+
 ## v0.1.4 — 2026-12-08
 
 - New: a short pixel animation when you open Double K: the KK box installs itself and DOUBLE types in. Click to skip it, or turn it off in Settings → General (Play shows it again).
