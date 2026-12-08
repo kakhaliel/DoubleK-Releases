@@ -1,5 +1,9 @@
 # What's new in Double K
 
+## v0.1.6 — 2026-12-08
+
+- Fixed: when an app's page gets new pictures, they show right after Double K checks, even if the page is already open (before, the old picture stayed until you opened another page).
+
 ## v0.1.5 — 2026-12-08
 
 - New: Clink, the real cost of your AI credits, with a live demo: pick a platform, a generation, how many and the tries, and see what it really costs.
