@@ -19,25 +19,25 @@
       ],
       "requirements": "macOS 14 or later",
       "icon": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/poof/icon.png",
-      "hero": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/poof/hero.webp",
+      "hero": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/poof/hero-2.webp",
       "screens": [
         {
-          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/poof/1.webp",
+          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/poof/1-2.webp",
           "title": "Copies, not names",
           "text": "Duplicates compares what is inside the files, not their names. The oldest copy is always kept, even if you select them all."
         },
         {
-          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/poof/2.webp",
+          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/poof/2-2.webp",
           "title": "Photos that look the same",
           "text": "Bursts, edits and resized copies are grouped with real thumbnails. Nothing is selected for you, and the Photos library is never touched."
         },
         {
-          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/poof/3.webp",
+          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/poof/3-2.webp",
           "title": "Every app up to date",
           "text": "Newer versions from the App Store, each developer’s own update feed and Homebrew, updated in one place. Only a version from the same developer is installed."
         },
         {
-          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/poof/4.webp",
+          "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/poof/4-2.webp",
           "title": "See where the space went",
           "text": "Space Lens draws your disk as blocks you can click into, folder by folder, with a list of the biggest items beside it."
         },
