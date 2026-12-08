@@ -1,5 +1,9 @@
 # What's new in Double K
 
+## v0.1.7 — 2026-12-08
+
+- Changed: apps you install from Double K now go in their own Double K folder inside Applications, so the family stays together. Apps you already have stay where they are.
+
 ## v0.1.6 — 2026-12-08
 
 - Fixed: when an app's page gets new pictures, they show right after Double K checks, even if the page is already open (before, the old picture stayed until you opened another page).
