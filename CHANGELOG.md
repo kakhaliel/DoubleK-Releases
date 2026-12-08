@@ -1,5 +1,9 @@
 # What's new in Double K
 
+## v0.1.4 — 2026-12-08
+
+- New: a short pixel animation when you open Double K: the KK box installs itself and DOUBLE types in. Click to skip it, or turn it off in Settings → General (Play shows it again).
+
 ## v0.1.3 — 2026-12-06
 
 - New: Popcorn, a home media server for your Mac, with a live demo: press Scan and watch messy file names become a library of movies and shows, or type a file name of your own.
