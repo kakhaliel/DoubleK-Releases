@@ -493,12 +493,12 @@
         {
           "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/clink/1.webp",
           "title": "The real price of one credit",
-          "text": "Add a platform with its plan: price, currency, credits, monthly or yearly. Type the amount from your bank statement, or let Clink use today's rate plus your bank's fee. One credit, one month and one unit of the plan's currency show in your own money."
+          "text": "Add a platform with its plan, then type what your bank charged you. One credit and one month show in the plan's currency and in yours."
         },
         {
           "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/clink/2.webp",
           "title": "An invoice from a calculation",
-          "text": "Press Invoice… on the calculator. Pick the number, the client, what to show and your payment methods, and export a clean A4 PDF in paper or dark style, with your own logo."
+          "text": "Press Invoice… on the calculator, pick the client, what to show and how you get paid, and export an A4 PDF with your logo."
         },
         {
           "image": "https://raw.githubusercontent.com/kakhaliel/DoubleK-Releases/main/apps/clink/3.webp",
