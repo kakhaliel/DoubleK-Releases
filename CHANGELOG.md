@@ -1,5 +1,9 @@
 # What's new in Double K
 
+## v0.1.8 — 2026-12-08
+
+- New: the Double K folder in Applications gets its own icon, a dark folder with the KK symbol, when Double K makes it.
+
 ## v0.1.7 — 2026-12-08
 
 - Changed: apps you install from Double K now go in their own Double K folder inside Applications, so the family stays together. Apps you already have stay where they are.
